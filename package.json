@@ -1,0 +1,24 @@
+{
+  "name": "secure-bank-playwright",
+  "version": "1.0.0",
+  "description": "Playwright automation practise.",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/devasuryashellsquare/secure-bank-playwright.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/devasuryashellsquare/secure-bank-playwright/issues"
+  },
+  "homepage": "https://github.com/devasuryashellsquare/secure-bank-playwright#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "dotenv": "^18.0.10"
+  }
+}
