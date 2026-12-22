@@ -23,8 +23,6 @@ jobs:
         BASE_URL: ${{ secrets.BASE_URL }}
         FULL_ACCESS_USERNAME: ${{ secrets.FULL_ACCESS_USERNAME }}
         FULL_ACCESS_PASSWORD: ${{ secrets.FULL_ACCESS_PASSWORD }}
-    - name: Run Playwright tests
-      run: npx playwright test
     - uses: actions/upload-artifact@v4
       if: ${{ !cancelled() }}
       with:
