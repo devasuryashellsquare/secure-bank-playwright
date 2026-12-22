@@ -19,6 +19,9 @@ jobs:
       run: npx playwright install --with-deps
     - name: Run Playwright tests
       run: npx playwright test
+      env:
+        FULL_ACCESS_USERNAME: ${{ secrets.FULL_ACCESS_USERNAME }}
+        FULL_ACCESS_PASSWORD: ${{ secrets.FULL_ACCESS_PASSWORD }}
     - uses: actions/upload-artifact@v4
       if: ${{ !cancelled() }}
       with:
