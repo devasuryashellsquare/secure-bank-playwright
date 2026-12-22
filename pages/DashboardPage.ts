@@ -26,7 +26,7 @@ export class DashboardPage {
   }
 
   async goto() {
-    await this.page.goto('https://qaplayground.com/bank/dashboard');
+    await this.page.goto('dashboard');
   }
 
   async openSection(linkName: string) {
