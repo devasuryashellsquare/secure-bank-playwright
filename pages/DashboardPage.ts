@@ -26,8 +26,7 @@ export class DashboardPage {
   }
 
   async goto() {
-    // Remember: NO leading slash so /bank/ stays intact
-    await this.page.goto('dashboard');
+    await this.page.goto('https://qaplayground.com/bank/dashboard');
   }
 
   async openSection(linkName: string) {
