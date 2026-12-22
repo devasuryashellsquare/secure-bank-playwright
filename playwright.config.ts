@@ -8,10 +8,7 @@ import dotenv from 'dotenv';
 import path from 'path';
 dotenv.config({ path: path.resolve(__dirname, '.env') });
 const authFile = 'playwright/.auth/user.json';
-const configuredBaseURL = process.env.BASE_URL?.trim();
-const baseURL = configuredBaseURL && /^https?:\/\//.test(configuredBaseURL)
-  ? configuredBaseURL.replace(/\/?$/, '/')
-  : 'https://qaplayground.com/bank/';
+const baseURL = 'https://qaplayground.com/bank/';
 
 /**
  * See https://playwright.dev/docs/test-configuration.
